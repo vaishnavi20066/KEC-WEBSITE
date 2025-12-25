@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    
+<h1 style="text-align:center;">Event Registration</h1>
+
+
+<div class="form-box">
+    <form onsubmit="return submitForm()">
+
+        <label>Student Name</label>
+        <input type="text" required>
+
+        <label>Department</label>
+        <input type="text" required>
+        <label>Section</label>
+        <input type="text" required>
+        <label>Roll Number</label>
+        <input type="text" required>
+        <label>Email</label>
+        <input type="email" required>
+        <label>Phone Number</label>
+        <input type="tel" required>
+        
+
+        <label>Year</label>
+        <select>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+        
+        <div style="text-align: center;">
+    <button type="submit" class="submit-btn">Submit</button>
+
+</div>
+    <script>
+function showMessage(event) {
+    event.preventDefault(); // stops page reload
+    alert("You are submitted successfully!");
+    return false;
+}
+</script>
+        
+        </form>
+</div>
+<style>
+   
+    .form-box {
+            width: 40%;
+            margin: auto;
+            background-image: url("admin.jpg");
+            background: rgb(89, 176, 90); 
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-style: dotted;
+        }
+
+        .form-box input, .form-box select {
+            width: 100%;
+            padding: 7px;
+            margin:  0;
+            border-spacing: 400cap;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #2e7d32;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        .submit-btn{
+            
+    background-color: #bd3939;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #bb3a3a;
+}
+
+        
+</style>

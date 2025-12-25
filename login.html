@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+
+    <style>
+        body {
+            /* margin: 0; */
+            height: 100vh;
+            display: flex;
+            justify-content: right;
+            align-items: center;
+
+            /* BACKGROUND IMAGE */
+            background-image: url("kcc.1.jpg");
+            background-size: cover;
+            background-position: center;
+            /* width: 500px; */
+
+            background-repeat: no-repeat;
+
+            font-family: Arial, sans-serif;
+        }
+
+        /* LOGIN BOX — UNCHANGED */
+        .login-box {
+            background: rgb(250, 248, 248);
+            padding: 30px;
+            width: 300px;
+            border-radius: 10px;
+            margin-top: 200px;
+            margin-right: 80px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #402edf;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="text"]
+        {
+            border: 2px solid #323131;
+        }
+        input[type="email"]
+        {
+            border: 2px solid #323131;
+        }
+        input[type="Password"]
+        {
+            border: 2px solid #323131;
+        }
+        input[type="submit"] {
+            background-color: #11cb4f;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            width: 322px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #11cb4f;
+        }
+    </style>
+    <style>
+.password-box {
+    position: relative;
+    width: 250px;
+}
+
+.password-box input {
+    width: 100%;
+    padding: 10px;
+    padding-right: 35px;   /* space for eye */
+    font-size: 16px;
+}
+
+.eye {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+    <h1>Login</h1>
+
+    <form onsubmit="return validateEmail()">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+        <label>Password</label>
+<div class="password-box">
+    <input type="password" id="password" placeholder="Enter password">
+    <span class="eye" onclick="togglePassword()">👁</span>
+</div>
+
+         <!-- <label>Password</label>
+         <input type="password" id="password" placeholder="Enter password">
+    <span class="eye" onclick="togglePassword()">👁</span> -->
+
+        <input type="submit" value="SUBMIT">
+
+</div>
+
+    </form>
+</div>
+
+<script>
+function validateEmail() {
+    var email = document.getElementById("email").value;
+
+    if (!email.endsWith("kongu.edu")) {
+        alert("Invalid email!");
+        return false;
+    }
+    return true;
+}
+function togglePassword() {
+    var pass = document.getElementById("password");
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+
+</script>
+
+</body>
+</html>

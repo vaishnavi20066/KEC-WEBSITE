@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Information System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+        }
+
+        /* HEADER */
+        /* .header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        } */
+         .header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+
+        .header h1 {
+            margin: 0;
+        }
+
+        /* CONTAINER */
+        .container {
+            padding: 30px;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        /* BOX / CARD */
+        .box {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+
+        .box h3 {
+            margin: 10px 0;
+            color: #1e3a8a;
+        }
+
+        .box p {
+            color: #555;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1e3a8a;
+            color: white;
+            margin-top: 30px;
+        }
+        /* MENU BOX */
+        .header{
+            position:relative;
+        }
+.menu-box {
+    
+    position: absolute;
+    top: 100px;
+    right: 30px;
+    /* background-color: #ffffff; */
+    /* padding: 10px 15px; */
+    /* border-radius: 10px; */
+    /* box-shadow: 0 5px 15px rgba(208, 199, 199, 0.2); */
+}
+
+.menu-box a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #91cd22;
+    /* margin: 0 10px; */
+    font-weight: bold;
+}
+
+/* .menu-box a:hover {
+    color: #1744a5; */
+/* } */
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Event Information System</h1>
+        <p>All College Events in One Platform</p>
+        <!-- <div class="navbar"> -->
+            <div class="menu-box">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="profile.html">Profile</a>
+</div>
+
+    
+    
+</div>
+    </div>
+
+
+    <!-- CONTENT -->
+    <div class="container">
+        <div class="grid">
+
+            <div class="box">
+                <h3>Clubs</h3>
+                <p>Technical, Cultural & Special Interest Clubs</p>
+            </div>
+
+            <div class="box">
+                <h3>Departments</h3>
+                <p>Department-wise Academic Events</p>
+            </div>
+
+            <div class="box">
+                <h3>Sports</h3>
+                <p>Sports Events & Tournaments</p>
+            </div>
+
+            <div class="box">
+                <h3>Social Activities</h3>
+                <p>NSS, NCC & Community Programs</p>
+            </div>
+
+            <div class="box">
+                <h3>Achievements</h3>
+                <p>Student & College Achievements</p>
+            </div>
+
+            <div class="box">
+                <h3>Volunteers</h3>
+                <p>Event Volunteers & Coordinators</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2025 Event Information System
+    </div>
+
+</body>
+</html>
